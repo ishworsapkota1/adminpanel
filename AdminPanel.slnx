@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AdminPanel.Application/AdminPanel.Application.csproj" />
+  <Project Path="AdminPanel.Domain/AdminPanel.Domain.csproj" />
+  <Project Path="AdminPanel.Infrastructure/AdminPanel.Infrastructure.csproj" />
+  <Project Path="AdminPanel.Web/AdminPanel.Web.csproj" />
+</Solution>
